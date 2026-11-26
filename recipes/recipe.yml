@@ -26,6 +26,7 @@ modules:
     repos:
       copr:
         - "@xr-sig/xrizer"
+        - "thesapd/headsetcontrol"
     install:
       packages:
         - rclone
@@ -37,6 +38,7 @@ modules:
         - zed-cli
         - uv
         - python3-tkinter
+        - headsetcontrol
    # remove:
    #   packages:
    #     # example: removing firefox (in favor of the flatpak)
